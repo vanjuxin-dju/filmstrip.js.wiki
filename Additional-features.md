@@ -1,0 +1,80 @@
+# Additional features
+
+## Perforations
+
+You can simply add a `show-perforations` class to the root div element.
+
+It will decorate your presentation with film perforations provided that your presentation type is a filmstrip and the whole presentation has a specific slide format (not flexible one).
+
+This type of decoration is shown in case there is some free space on the left and right sides (for vertical scrolling) or on the top and the bottom sides (for horizontal scrolling).
+
+**The perforations won't be shown if the presentation type is separate diapositive slideshow or some slides have different formats!**
+
+### Examples
+
+Vertical filmstrip, 4:3 landscape format, this **will** work:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical slide-format-4-3-landscape show-perforations">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Vertical filmstrip, 4:3 landscape format, the second slide has different format, this **will not** work:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical slide-format-4-3-landscape show-perforations">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide slide-format-16-9-portrait">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Vertical filmstrip, flexible format, this **will not** work:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical show-perforations">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Diapositive slideshow with offscreen direction set to down, 16:9 portrait format, this **will not** work:
+
+```
+<div class="slides slides-separate slide-format-16-9-portrait show-perforations">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
