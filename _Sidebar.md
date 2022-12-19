@@ -1,3 +1,5 @@
+[Home](https://github.com/vanjuxin-dju/filmstrip.js/wiki)
+
 [Quick start](https://github.com/vanjuxin-dju/filmstrip.js/wiki/Quick-start)
 
 [Types of presentations](https://github.com/vanjuxin-dju/filmstrip.js/wiki/Types-of-presentations)
