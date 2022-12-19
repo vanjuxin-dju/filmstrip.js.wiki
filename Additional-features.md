@@ -85,6 +85,8 @@ You can simply add a `data-switch-after="time in seconds"` attribute either to t
 
 It will automate flipping slides in your presentation. 
 
+### Examples
+
 Vertical filmstrip with automated flipping, each slide is shown for 15 seconds:
 
 ```
