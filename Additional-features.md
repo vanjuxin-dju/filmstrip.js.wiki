@@ -135,3 +135,49 @@ Vertical filmstrip without automated flipping, but the second slide will be auto
     ...
 </div>
 ```
+
+## Slideshow loop
+
+You can simply add a `data-loop="loop"` attribute to the root div element.
+
+It will turn your presentation into a continuous slideshow.
+
+This is a nice addition for the automated slide flipping.
+
+### Examples
+
+Vertical filmstrip with loop:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical" data-loop="loop">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Vertical filmstrip with loop and automated flipping, each slide is shown for 15 seconds:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical" data-loop="loop" data-switch-after="15">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
