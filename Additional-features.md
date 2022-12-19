@@ -78,3 +78,58 @@ Diapositive slideshow with offscreen direction set to down, 16:9 portrait format
     ...
 </div>
 ```
+
+## Automated slides flipping
+
+You can simply add a `data-switch-after="time in seconds"` attribute either to the root div element or to a specific slide element.
+
+It will automate flipping slides in your presentation. 
+
+Vertical filmstrip with automated flipping, each slide is shown for 15 seconds:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical" data-switch-after="15">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Vertical filmstrip with automated flipping, each slide is shown for 15 seconds, but the second slide is shown for 20 seconds:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical" data-switch-after="15">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide" data-switch-after="20">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
+
+Vertical filmstrip without automated flipping, but the second slide will be automatically flipped in 20 seconds:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    <section class="slide" data-switch-after="20">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
