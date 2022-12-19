@@ -1,16 +1,16 @@
 # Types of presentations
 You can add some other classes to the root div element:
 
-|            Class              |                                               Description                                                 |
-|-------------------------------|-----------------------------------------------------------------------------------------------------------|
-| `slides-filmstrip`            | Makes your presentation look like a diafilm filmstrip (default if not set).                               |
-| `slides-filmstrip-vertical`   | Is used along with `slides-filmstrip` class. Sets up vertical scrolling (default if not set).             |
-| `slides-filmstrip-horizontal` | Is used along with `slides-filmstrip` class. Sets up horizontal scrolling.                                |
-| `slides-separate`             | Makes your presentation look like a diapositive slideshow.                                                |
-| `slides-separate-down`        | Is used along with `slides-separate` class. Sets up an animation direction to down (default if not set).  |
-| `slides-separate-up`          | Is used along with `slides-separate` class. Sets up an animation direction to up.                         |
-| `slides-separate-left`        | Is used along with `slides-separate` class. Sets up an animation direction to left.                       |
-| `slides-separate-right`       | Is used along with `slides-separate` class. Sets up an animation direction to right.                      |
+|            Class              |                                               Description                                              |
+|-------------------------------|--------------------------------------------------------------------------------------------------------|
+| `slides-filmstrip`            | Makes your presentation look like a diafilm filmstrip (default if not set).                            |
+| `slides-filmstrip-vertical`   | Used along with `slides-filmstrip` class. Sets up vertical scrolling (default if not set).             |
+| `slides-filmstrip-horizontal` | Used along with `slides-filmstrip` class. Sets up horizontal scrolling.                                |
+| `slides-separate`             | Makes your presentation look like a diapositive slideshow.                                             |
+| `slides-separate-down`        | Used along with `slides-separate` class. Sets up an animation direction to down (default if not set).  |
+| `slides-separate-up`          | Used along with `slides-separate` class. Sets up an animation direction to up.                         |
+| `slides-separate-left`        | Used along with `slides-separate` class. Sets up an animation direction to left.                       |
+| `slides-separate-right`       | Used along with `slides-separate` class. Sets up an animation direction to right.                      |
 
 ## Examples
 
