@@ -13,6 +13,8 @@ There are the following slide formats:
 
 These classes can be added either to the root div element (`<div class="slides">`) or to a specific slide element (`<section class="slide">`).
 
+**It is highly recommended to specify a slide format and not to use flexible one.**
+
 Examples:
 
 Vertical filmstrip (by default), all slides with 4:3 landscape format:
