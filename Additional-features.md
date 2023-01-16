@@ -181,3 +181,24 @@ Vertical filmstrip with loop and automated flipping, each slide is shown for 15 
     ...
 </div>
 ```
+
+## Old film style
+
+You can simply add a `show-old-film-style` class to the root div element.
+
+It will decorate your presentation with scratches like an old age-worn film provided that your presentation has a specific slide format (not flexible one).
+
+### Examples
+
+Vertical filmstrip, 4:3 landscape format with perforations and worn-out effect:
+
+```
+<div class="slides slides-filmstrip slides-filmstrip-vertical slide-format-4-3-landscape show-perforations show-old-film-style">
+    <section class="slide">
+        <div class="slide-content">
+            <h1>Welcome to Filmstrip.js</h1>
+        </div>
+    </section>
+    ...
+</div>
+```
