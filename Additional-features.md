@@ -2,7 +2,7 @@
 
 ## Perforations
 
-You can simply add a `show-perforations` class to the root div element.
+You can simply add a `show-perforations` class to the root div element (available in full version).
 
 It will decorate your presentation with film perforations provided that your presentation type is a filmstrip and the whole presentation has a specific slide format (not flexible one).
 
@@ -81,7 +81,7 @@ Diapositive slideshow with offscreen direction set to down, 16:9 portrait format
 
 ## Automated slides flipping
 
-You can simply add a `data-switch-after="time in seconds"` attribute either to the root div element or to a specific slide element.
+You can simply add a `data-switch-after="time in seconds"` attribute either to the root div element or to a specific slide element (available in full version).
 
 It will automate flipping slides in your presentation. 
 
@@ -184,7 +184,7 @@ Vertical filmstrip with loop and automated flipping, each slide is shown for 15 
 
 ## Old film style
 
-You can simply add a `show-old-film-style` class to the root div element.
+You can simply add a `show-old-film-style` class to the root div element (available in full version).
 
 It will decorate your presentation with scratches like an old age-worn film provided that your presentation has a specific slide format (not flexible one).
 
